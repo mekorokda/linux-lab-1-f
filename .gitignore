@@ -1,0 +1,24 @@
+# Shell history and credentials
+.bash_history
+.zsh_history
+*_history
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Temporary/editor files
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Generated local results (review before committing)
+results/*
+!results/.gitkeep
